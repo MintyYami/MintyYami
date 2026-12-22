@@ -18,7 +18,7 @@ Other Skills: Agile & SCRUM, OOP, Debugging, Unit Testing, Design Patterns & Arc
 
 **Recent Personal Projects**:
 
-[![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=MintyYami&repo=perfectionist&theme=tokyonight&hide_border=true)](https://github.com/MintyYami/perfectionist)
+<a href="https://github.com/MintyYami/perfectionist"><img align="top" alt="perfectionist" src="https://github-stats-extended.vercel.app/api/pin/?username=MintyYami&repo=perfectionist&theme=tokyonight&hide_border=true" /></a>
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=MintyYami&repo=support-ticket-analyser&theme=tokyonight&hide_border=true)](https://github.com/MintyYami/support-ticket-analyser)
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=MintyYami&repo=pathfinding-intelligent-agent&theme=tokyonight&hide_border=true)](https://github.com/MintyYami/pathfinding-intelligent-agent)
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=MintyYami&repo=transportation-booking-chatbot&theme=tokyonight&hide_border=true)](https://github.com/MintyYami/transportation-booking-chatbot)
@@ -29,7 +29,7 @@ Other Skills: Agile & SCRUM, OOP, Debugging, Unit Testing, Design Patterns & Arc
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=MintyYami&repo=adaptive-timetable-personaliser&theme=tokyonight&hide_border=true)](https://github.com/MintyYami/adaptive-timetable-personaliser)
 [![Readme Card](https://github-stats-extended.vercel.app/api/pin/?username=MintyYami&repo=mental-un-health-agent&theme=tokyonight&hide_border=true)](https://github.com/MintyYami/mental-un-health-agent)
 
-**GitHub Project Statistics**:
+**Profile Statistics**:
 
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=MintyYami&theme=tokyonight&hide_border=true)](https://github.com/MintyYami)
-[![GitHub Statistics](https://github-stats-extended.vercel.app/api?username=MintyYami&theme=tokyonight&hide_border=true&custom_title=Public&nbsp;Project&nbsp;Statistics&show_icons=true&hide_rank=true&include_all_commits=true&hide=contribs,prs,issues)](https://github.com/MintyYami)
+<a href="https://github.com/MintyYami"><img align="top" alt="GitHub Top Language" src="./profile/top-langs.svg" /></a>
+<a href="https://github.com/MintyYami"><img align="top" alt="GitHub Statistics" src="./profile/stats.svg" /></a>
