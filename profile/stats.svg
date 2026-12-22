@@ -1,14 +1,14 @@
 
       <svg
-        width="434.19999790191656"
+        width="304"
         height="170"
-        viewBox="0 0 434.19999790191656 170"
+        viewBox="0 0 304 170"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Mint Cheepchiewcharnchai&#39;s GitHub Stats, Rank: C+</title>
+        <title id="titleId">Github Stats, Rank: C+</title>
         <desc id="descId">Total Stars Earned: 1, Total Commits  : 247, Total PRs: 8, Total Issues: 11</desc>
         <style>
           .header {
@@ -117,7 +117,7 @@
           rx="4.5"
           height="99%"
           stroke="#e4e2e2"
-          width="433.19999790191656"
+          width="303"
           fill="#1a1b27"
           stroke-opacity="0"
         />
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Mint Cheepchiewcharnchai&#39;s GitHub Stats</text>
+      >Github Stats</text>
     </g>
       </g>
     
